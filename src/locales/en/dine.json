@@ -1,0 +1,145 @@
+{
+  "name": "Dine",
+  "nav": {
+    "skip": "Skip to content",
+    "home": "Dine, home",
+    "language": "العربية",
+    "demo": "A demo project: the restaurant and its bookings are made up.",
+    "book": "The restaurant’s book"
+  },
+  "account": {
+    "title": "Your account",
+    "open": "{{name}}’s account",
+    "signUp": "Create an account",
+    "signIn": "Sign in",
+    "signOut": "Sign out",
+    "mine": "My reservations"
+  },
+  "book": "Book a table",
+  "footer": {
+    "line1": "Marthwaite, Sedbergh",
+    "line2": "Cumbria",
+    "open": "Open Times",
+    "weekdays": "Mon - Fri: 09:00 AM - 10:00 PM",
+    "weekend": "Sat - Sun: 09:00 AM - 11:30 PM"
+  },
+  "home": {
+    "title": "Exquisite dining\nsince 1989",
+    "text": "Experience our seasonal menu in beautiful country surroundings. Eat the freshest produce from the comfort of our farmhouse.",
+    "place": "Enjoyable place\nfor all the family",
+    "placeText": "Our relaxed surroundings make dining with us a great experience for everyone. We can even arrange a tour of the farm before your meal.",
+    "food": "The most locally sourced food",
+    "foodText": "All our ingredients come directly from our farm or local fishery. So you can be sure that you’re eating the freshest, most sustainable food.",
+    "menu": "A few highlights from our menu",
+    "menuText": "We cater for all dietary requirements, but here’s a glimpse at some of our diner’s favourites. Our menu is revamped every season.",
+    "ready": "Ready to make a reservation?",
+    "events": "Events"
+  },
+  "dish": {
+    "salmon": {
+      "name": "Seared Salmon Fillet",
+      "text": "Our locally sourced salmon served with a refreshing buckwheat summer salad."
+    },
+    "beef": {
+      "name": "Rosemary Filet Mignon",
+      "text": "Our prime beef served to your taste with a delicious choice of seasonal sides."
+    },
+    "chocolate": {
+      "name": "Summer Fruit Chocolate Mousse",
+      "text": "Creamy mousse combined with summer fruits and dark chocolate shavings."
+    }
+  },
+  "event": {
+    "family-gathering": {
+      "name": "Family Gathering",
+      "text": "We love catering for entire families. So please bring everyone along for a special meal with your loved ones. We’ll provide a memorable experience for all."
+    },
+    "special-events": {
+      "name": "Special Events",
+      "text": "Whether it’s a romantic dinner or special date you’re celebrating with others we’ll look after you. We’ll be sure to mark your special date with an unforgettable meal."
+    },
+    "social-events": {
+      "name": "Social Events",
+      "text": "Are you looking to have a larger social event? No problem! We’re more than happy to cater for big parties. We’ll work with you to make your event a hit with everyone."
+    }
+  },
+  "form": {
+    "title": "Reservations",
+    "text": "We can’t wait to host you. If you have any special requirements please feel free to call on the phone number below. We’ll be happy to accommodate you.",
+    "name": "Name",
+    "email": "Email",
+    "date": "Pick a date",
+    "month": "Month",
+    "day": "Day",
+    "year": "Year",
+    "mm": "MM",
+    "dd": "DD",
+    "yyyy": "YYYY",
+    "time": "Pick a time",
+    "hour": "Hour",
+    "minute": "Minutes",
+    "half": "Morning or afternoon",
+    "am": "AM",
+    "pm": "PM",
+    "fewer": "One person fewer",
+    "more": "One person more",
+    "people_one": "{{count}} person",
+    "people_other": "{{count}} people",
+    "submit": "Make reservation",
+    "required": "This field is required",
+    "badEmail": "Please use a valid email address",
+    "incomplete": "This field is incomplete",
+    "badDate": "That date doesn’t exist",
+    "badTime": "That time doesn’t exist",
+    "past": "That time has already passed. Please pick a later one.",
+    "far": "We take reservations up to two months ahead.",
+    "closed": "On {{day}} we seat guests from {{from}} to {{to}}.",
+    "quarter": "We seat guests every quarter of an hour. Would one of these suit you?",
+    "full": "We’re full at {{time}}. These are the nearest free times that day:",
+    "fullDay": "We’re full on {{day}}. Please try another day.",
+    "tooMany": "You already have four reservations coming up with this email.",
+    "failed": "We couldn’t make your reservation. Check your connection and try again."
+  },
+  "done": {
+    "title": "Your table is waiting",
+    "text": "{{people}}, {{day}} at {{time}}. Your reservation is number {{number}}.",
+    "keep": "Create an account to change your plans later",
+    "mine": "See my reservations",
+    "another": "Make another reservation"
+  },
+  "mine": {
+    "title": "My reservations",
+    "empty": "Nothing booked yet.",
+    "failed": "We couldn’t load your reservations. Check your connection and try again.",
+    "cancel": "Cancel",
+    "cancelOf": "Cancel the reservation on {{day}}",
+    "cancelled": "Your reservation is cancelled",
+    "cancelFailed": "It’s too late to cancel this one here. Please call us on {{phone}}.",
+    "number": "Number {{number}}"
+  },
+  "status": {
+    "booked": "Booked",
+    "seated": "Seated",
+    "missed": "Didn’t come",
+    "cancelled": "Cancelled"
+  },
+  "desk": {
+    "title": "The book",
+    "site": "Back to the site",
+    "demo": "This is a copy to try: the guests are made up, and your changes go when you close the page.",
+    "previous": "The day before",
+    "next": "The day after",
+    "today": "Today",
+    "guests_zero": "No guests",
+    "guests_one": "{{count}} guest",
+    "guests_other": "{{count}} guests",
+    "tables_zero": "no tables",
+    "tables_one": "{{count}} table",
+    "tables_other": "{{count}} tables",
+    "none": "Nobody has booked for this day yet.",
+    "statusOf": "Status of {{name}}’s reservation",
+    "failed": "That didn’t work. Check your connection and try again.",
+    "busy": "Guests through the day",
+    "at": "{{time}}: {{count}} guests"
+  }
+}
