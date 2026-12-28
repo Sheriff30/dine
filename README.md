@@ -2,7 +2,7 @@
 
 A restaurant's site, with table booking that works: it knows the opening hours, how full the room is, and what to offer instead. In English and Arabic.
 
-**Live:** https://LIVE
+**Live:** https://dine-omega.vercel.app
 
 A demo project: the restaurant and its bookings are made up.
 
@@ -25,7 +25,7 @@ A demo project: the restaurant and its bookings are made up.
 
 ```bash
 pnpm install
-cp .env.example .env   # your Supabase URL and publishable key
+cp .env.example .env   # your own Supabase URL and publishable key
 pnpm dev
 ```
 
