@@ -44,6 +44,9 @@ export const SiteFooter: FC = () => {
         <KitLink href={FULL_ROUTES_PATH.DINE.BOOK} className="focus-ring underline underline-offset-4 hover:text-white">
           {t('nav.book')}
         </KitLink>
+        <span lang="en" dir="ltr">
+          Made with love by Sherif Fouad
+        </span>
       </p>
     </footer>
   );
